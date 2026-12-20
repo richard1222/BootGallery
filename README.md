@@ -49,3 +49,8 @@ make host-test
 ## Credits
 
 by Richard (Saber)
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
